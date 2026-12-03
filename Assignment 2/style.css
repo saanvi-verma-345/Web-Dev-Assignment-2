@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    background-color: #f2f2f2;
+}
+.div1{
+    display: block;
+    justify-content: center;
+    background-color:white;
+    color: black;
+    gap: 20px;
+}
+.T1{
+    margin-left: auto;
+    margin-right: auto;
+}
